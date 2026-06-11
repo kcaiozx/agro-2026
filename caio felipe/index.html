@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte & Sustentável</title>
+    <style>
+        /* Configurações Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f3f0f7;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, #4a148c, #7b1fa2);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 5px solid #ea80fc;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Seção de Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 20px rgba(123, 31, 162, 0.05);
+            border-top: 5px solid #7b1fa2;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card.sustentavel {
+            border-top-color: #ba68c8;
+        }
+
+        .card h2 {
+            color: #4a148c;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        .card p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        /* Destaque / Frase de Efeito */
+        .destaque {
+            background-color: #ea80fc;
+            color: #4a148c;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin-top: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #4a148c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agro Forte & Sustentável</h1>
+        <p>A força da produção unida ao respeito pelo futuro do planeta</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            <div class="card">
+                <h2>O Agro é Forte</h2>
+                <p>O setor que move a economia, alimenta nações e lidera a inovação tecnológica no campo. Ser forte significa ter produtividade, segurança alimentar e eficiência de ponta a ponta na cadeia produtiva.</p>
+                <p><strong>Pilares:</strong> Alta tecnologia, infraestrutura moderna e inteligência de mercado.</p>
+            </div>
+
+            <div class="card sustentavel">
+                <h2>O Agro é Sustentável</h2>
+                <p>Produzir em harmonia com a natureza é o nosso maior compromisso. A sustentabilidade garante a preservação do solo, dos recursos hídricos e da biodiversidade para as próximas gerações.</p>
+                <p><strong>Pilares:</strong> Práticas regenerativas, bioinsumos, redução de carbono e energia limpa.</p>
+            </div>
+        </div>
+
+        <div class="destaque">
+            "A união perfeita entre a potência econômica e a responsabilidade ambiental."
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Cultivando um Futuro Melhor</p>
+    </footer>
+
+</body>
+</html>
